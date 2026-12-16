@@ -1,0 +1,19 @@
+data/
+*.log
+node_modules/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.pem
+*.key
+
+# Izvorne fotografije i logo već imaju kopije u public/media.
+/buketi/
+/svece/
+/logo1.png
+Thumbs.db
+.DS_Store
